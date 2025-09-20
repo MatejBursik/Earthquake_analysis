@@ -1,5 +1,9 @@
 # Earthquake_analysis
 
+## Goal
+- Analysis: evaluate trends and correlations in the data
+- AI Prediction: model predicting risk/likelihood of a earthqueke based on location and time frame.
+
 ## Dataset
 File: [earthquake_1995-2023.csv](dataset/earthquake_1995-2023.csv)
 
