@@ -7,7 +7,9 @@
 ## Dataset
 File: [earthquake_1995-2023.csv](dataset/earthquake_1995-2023.csv)
 
-Source: [Kaggle](https://www.kaggle.com/datasets/warcoder/earthquake-dataset)
+Source: I found the dataset on [Kaggle](https://www.kaggle.com/datasets/warcoder/earthquake-dataset) but the source of the data is the USGS (United States Geological Survey), and the information was obtained via API requests ([source](https://earthquake.usgs.gov/earthquakes/search/))
+
+Additional documentation associated with the data are here: [docs](https://earthquake.usgs.gov/data/comcat/)
 
 Datasets contain records of 1000 earthquakes from 5/5/1995 to 1/1/2023. The meaning of all columns is as follows:
 
@@ -16,7 +18,7 @@ Datasets contain records of 1000 earthquakes from 5/5/1995 to 1/1/2023. The mean
 - date_time: date and time
 - cdi: The maximum reported intensity for the event range
 - mmi: The maximum estimated instrumental intensity for the event
-- alert: The alert level - “green”, “yellow”, “orange”, and “red”
+- alert: The alert level - “green”, “yellow”, “orange”, and “red”. The alert level is based on the PAGER earthquake impact scale.
 - tsunami: "1" for events in oceanic regions and "0" otherwise
 - sig: A number describing how significant the event is. Larger numbers indicate a more significant event. This value is determined on a number of factors, including: magnitude, maximum - MMI, felt reports, and estimated impact
 - net: The ID of a data contributor. Identifies the network considered to be the preferred source of information for this event.

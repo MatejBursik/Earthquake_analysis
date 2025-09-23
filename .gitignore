@@ -3,3 +3,8 @@ TODO.txt
 # Generated secondary datasets from data cleaning and preparation
 dataset/cleaned_earthquake_data.parquet
 dataset/model_earthquake_data.parquet
+
+# Map files except .zip
+dataset/maps/*
+!dataset/maps/ne_110m_admin_0_countries.zip
+
