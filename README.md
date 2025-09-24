@@ -2,7 +2,7 @@
 
 ## Goal
 - Analysis: evaluate trends and correlations in the data
-- AI Prediction: model predicting risk/likelihood of a earthqueke based on location and time frame.
+- AI Prediction: model predicting the likelihood an earthquake will cause a tsunami based on its geographic location and intensity
 
 ## Dataset
 File: [earthquake_1995-2023.csv](dataset/earthquake_1995-2023.csv)
