@@ -26,7 +26,7 @@ Datasets contain records of 1000 earthquakes from 5/5/1995 to 1/1/2023. The mean
 - dmin: Horizontal distance from the epicenter to the nearest station
 - gap: The largest azimuthal gap between azimuthally adjacent stations (in degrees). In general, the smaller this number, the more reliable is the calculated horizontal position of the - earthquake. Earthquake locations in which the azimuthal gap exceeds 180 degrees typically have large location and depth uncertainties
 - magType: The method or algorithm used to calculate the preferred magnitude for the event
-- depth: The depth where the earthquake begins to rupture
+- depth: The depth where the earthquake begins to rupture. This depth may be relative to the WGS84 geoid, mean sea-level, or the average elevation of the seismic stations which provided arrival-time data for the earthquake location. The depth is measured in kilometers.
 - latitude / longitude: coordinate system by means of which the position or location of any place on Earth's surface can be determined and described
 - location: location within the country
 - continent: continent of the earthquake hit country
